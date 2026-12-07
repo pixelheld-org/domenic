@@ -29,7 +29,13 @@ export function Navbar() {
   // Beim statischen Prerender liefert usePathname() den Pfad der Route, der
   // Proxy schreibt keine URLs um. Ein Pfad aus headers() im Layout würde jede
   // Seite dynamisch machen.
-  const pathname = usePathname() ?? "/";
+  // Die Startseite hat ISR (Google-Reviews, revalidate). Bei der
+  // Neugenerierung auf Vercel kommt "/" als "/index" an. Ohne Normalisierung
+  // landet dann dunkler Navbar-Text im gecachten HTML, und React korrigiert
+  // die Klassen beim Hydrieren nicht (erst nach dem ersten Scroll).
+  const rawPathname = usePathname() ?? "/";
+  const pathname =
+    rawPathname === "/index" ? "/" : rawPathname.replace(/\/index$/, "");
   const isBookingPage = pathname === "/buchen";
   const hasDarkHero = DARK_HERO_PATHS.has(pathname);
   // Text/icon color: dark by default (white-hero pages), white only on dark-hero
