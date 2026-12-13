@@ -9,6 +9,8 @@ type Props = {
   telHref: string;
   /** Icon vor dem Label: Kalender (Buchung) oder Brief (Mail-Anfrage) */
   icon?: "calendar" | "mail";
+  /** Label „Termin in der Praxis buchen" statt „Termin buchen" (Hausbesuche pausiert) */
+  praxisLabel?: boolean;
   /**
    * IDs von Elementen, die den CTA bereits zeigen (Hero-CTA, Schluss-CTA,
    * Footer). Solange eines davon im Viewport ist, bleibt die Leiste verborgen.
@@ -28,6 +30,7 @@ export function MobileStickyCta({
   href,
   telHref,
   icon = "calendar",
+  praxisLabel = false,
   watchIds,
 }: Props) {
   const [hiddenBy, setHiddenBy] = useState<Set<string>>(
@@ -106,7 +109,11 @@ export function MobileStickyCta({
             className={primaryClass}
           >
             <Icon size={16} strokeWidth={2.5} aria-hidden={true} />
-            <span data-edit-id="sticky-cta-buchen">Termin buchen</span>
+            {praxisLabel ? (
+              <span data-edit-id="sticky-cta-praxis">Termin in der Praxis buchen</span>
+            ) : (
+              <span data-edit-id="sticky-cta-buchen">Termin buchen</span>
+            )}
           </Link>
         )}
         <a
