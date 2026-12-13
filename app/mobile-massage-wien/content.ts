@@ -28,3 +28,13 @@ export const MAIL_HREF =
   "mailto:praxis@heilmasseur-domenic.at?subject=" +
   encodeURIComponent("Anfrage Hausbesuch");
 export const TEL_HREF = "tel:+436701895256";
+
+/**
+ * Hausbesuche pausiert (seit Dezember 2026, hohe Auslastung in der Praxis).
+ * true: Hero, Hotel-Abschnitt, Abschluss und Sticky-Leiste zeigen den Hinweis
+ * mit „Termin in der Praxis buchen" und der Telefonnummer.
+ * false: Seite ist wieder wie vorher, Hausbesuche können angefragt werden.
+ */
+export const MOBILE_PAUSED = true;
+
+export const PRAXIS_BOOKING_HREF = "/buchen";

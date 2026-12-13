@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import { MOBILE_PAUSED } from "@/app/mobile-massage-wien/content";
 import { MobileStickyCta } from "./MobileStickyCta";
 
 /** Seiten, auf denen die Leiste nichts verloren hat. */
@@ -32,7 +33,11 @@ export function SiteStickyCta({
   if (HIDDEN_PREFIXES.some((p) => pathname.startsWith(p))) return null;
 
   const telHref = `tel:${phone.replace(/\s/g, "")}`;
-  const isMobileMassage = pathname.startsWith("/mobile-massage-wien");
+  const onMobileMassagePage = pathname.startsWith("/mobile-massage-wien");
+  // Solange Hausbesuche pausiert sind, führt die Leiste auch hier zur
+  // Praxis-Buchung statt zur Hausbesuch-Anfrage – mit eindeutigem Label.
+  const isMobileMassage = !MOBILE_PAUSED && onMobileMassagePage;
+  const praxisLabel = MOBILE_PAUSED && onMobileMassagePage;
 
   // key={pathname}: Bei Soft-Navigation muss die Leiste neu aufsetzen, sonst
   // beobachtet sie weiter die Ziel-Elemente der vorigen Seite.
@@ -54,6 +59,7 @@ export function SiteStickyCta({
       href="/buchen"
       telHref={telHref}
       icon="calendar"
+      praxisLabel={praxisLabel}
       watchIds={WATCH_IDS}
     />
   );

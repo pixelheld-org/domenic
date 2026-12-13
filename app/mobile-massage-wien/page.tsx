@@ -1,6 +1,15 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { ArrowUpRight, Mail, MapPin, Phone, Plus, Star } from "lucide-react";
+import {
+  ArrowUpRight,
+  CalendarDays,
+  Info,
+  Mail,
+  MapPin,
+  Phone,
+  Plus,
+  Star,
+} from "lucide-react";
 import { Footer } from "@/components/Footer";
 import { FaqJsonLd } from "@/components/FaqJsonLd";
 import { JsonLdService } from "@/components/JsonLdService";
@@ -10,6 +19,8 @@ import {
   GOOGLE_MAPS_URL,
   IMAGES,
   MAIL_HREF,
+  MOBILE_PAUSED,
+  PRAXIS_BOOKING_HREF,
   TEL_HREF,
 } from "./content";
 
@@ -183,52 +194,100 @@ export default async function MobileMassageWien() {
                     </span>
                   </h1>
 
-                  <p
-                    data-edit-id="mm-hero-subtitle"
-                    className={`mt-6 max-w-xl text-[17px] leading-[1.6] ${T_BODY} sm:mt-7 sm:text-lg sm:leading-[1.65]`}
-                  >{"Ich komme mit Liege, Ölen und Handtüchern direkt zu Ihnen. Sie brauchen nichts vorzubereiten – ich bringe alles für eine professionelle Behandlung bei Ihnen zuhause mit."}</p>
-
-                  {/* Preis-Lockup */}
-                  <div
-                    className={`mt-8 flex flex-wrap items-end gap-x-6 gap-y-2 sm:mt-9 ${RISE}`}
-                    style={rise(240)}
-                  >
-                    <span
-                        className={`${NUM} text-[3.1rem] leading-[0.85] text-[#f2a93b] sm:text-[3.7rem]`}
+                  {MOBILE_PAUSED ? (
+                    /* Hausbesuche pausiert: Hinweis statt Vorspann, Preis und Anfrage-CTA.
+                       Schalter: MOBILE_PAUSED in ./content.ts */
+                    <div
+                      id="hero-cta"
+                      className={`mt-8 max-w-[40rem] rounded-[1.25rem] border border-[#f2a93b]/45 bg-[#07302f]/70 p-4 backdrop-blur-sm sm:mt-9 sm:p-6 ${RISE}`}
+                      style={rise(240)}
+                    >
+                      <p className={`flex items-center gap-2 ${EYEBROW}`}>
+                        <Info
+                          size={15}
+                          strokeWidth={2.5}
+                          aria-hidden={true}
+                          className="shrink-0"
+                        />
+                        <span data-edit-id="mm-paused-eyebrow">Mobile Massagen</span>
+                      </p>
+                      <p
+                        data-edit-id="mm-paused-title"
+                        className={`mt-3 text-balance text-[19px] font-bold leading-tight tracking-[-0.01em] sm:text-[23px] ${T_PRIMARY}`}
                       >
-                        <span data-edit-id="mm-hero-price-prefix" className="mr-2 align-top text-[1.3rem] font-semibold sm:text-[1.5rem]">
-                          ab
+                        Vorübergehend nicht verfügbar
+                      </p>
+                      <p
+                        data-edit-id="mm-paused-text"
+                        className={`mt-2.5 text-[15px] leading-[1.6] sm:text-base ${T_BODY}`}
+                      >{"Aufgrund der derzeit hohen Auslastung in meiner Praxis biete ich bis auf Weiteres keine mobilen Massagen an. Vielen Dank für Ihr Verständnis."}</p>
+                      <div className="mt-5 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+                        {/* Am Handy ohne Icon und etwas kompakter, damit der
+                            längere Text in eine Zeile passt. */}
+                        <a
+                          href={PRAXIS_BOOKING_HREF}
+                          className={`${BTN_GOLD} text-balance text-center max-sm:gap-0 max-sm:px-4 max-sm:text-[14px]`}
+                        >
+                          <CalendarDays
+                            size={17}
+                            strokeWidth={2.25}
+                            aria-hidden={true}
+                            className="max-sm:hidden"
+                          />
+                          <span data-edit-id="mm-paused-cta-praxis">Stattdessen Termin in der Praxis buchen</span>
+                        </a>
+                      </div>
+                    </div>
+                  ) : (
+                    <>
+                      <p
+                        data-edit-id="mm-hero-subtitle"
+                        className={`mt-6 max-w-xl text-[17px] leading-[1.6] ${T_BODY} sm:mt-7 sm:text-lg sm:leading-[1.65]`}
+                      >{"Ich komme mit Liege, Ölen und Handtüchern direkt zu Ihnen. Sie brauchen nichts vorzubereiten – ich bringe alles für eine professionelle Behandlung bei Ihnen zuhause mit."}</p>
+
+                      {/* Preis-Lockup */}
+                      <div
+                        className={`mt-8 flex flex-wrap items-end gap-x-6 gap-y-2 sm:mt-9 ${RISE}`}
+                        style={rise(240)}
+                      >
+                        <span
+                            className={`${NUM} text-[3.1rem] leading-[0.85] text-[#f2a93b] sm:text-[3.7rem]`}
+                          >
+                            <span data-edit-id="mm-hero-price-prefix" className="mr-2 align-top text-[1.3rem] font-semibold sm:text-[1.5rem]">
+                              ab
+                            </span>
+                            <span data-edit-id="mm-hero-price">120</span>
+                            <span className="ml-1.5 align-top text-[2rem]">€</span>
+                          </span>
+                        <span className="pb-0.5">
+                          <span
+                            className={`block text-[15px] font-semibold ${T_PRIMARY}`}
+                          >
+                            <span data-edit-id="mm-hero-duration">für 60 oder 90 Minuten</span>
+                          </span>
+                          <span className={`block text-[14px] ${T_MUTED}`}>
+                            inkl. Anfahrt in nahegelegene Innenbezirke
+                          </span>
                         </span>
-                        <span data-edit-id="mm-hero-price">120</span>
-                        <span className="ml-1.5 align-top text-[2rem]">€</span>
-                      </span>
-                    <span className="pb-0.5">
-                      <span
-                        className={`block text-[15px] font-semibold ${T_PRIMARY}`}
-                      >
-                        <span data-edit-id="mm-hero-duration">für 60 oder 90 Minuten</span>
-                      </span>
-                      <span className={`block text-[14px] ${T_MUTED}`}>
-                        inkl. Anfahrt in nahegelegene Innenbezirke
-                      </span>
-                    </span>
-                  </div>
+                      </div>
 
-                  {/* CTA: Anfrage per E-Mail, Telefon als Zweitweg */}
-                  <div
-                    id="hero-cta"
-                    className={`mt-8 flex flex-col items-stretch gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center ${RISE}`}
-                    style={rise(320)}
-                  >
-                    <a href={MAIL_HREF} className={BTN_GOLD}>
-                      <Mail size={17} strokeWidth={2.25} aria-hidden={true} />
-                      <span data-edit-id="mm-hero-cta">Hausbesuch anfragen</span>
-                    </a>
-                    <a href={TEL_HREF} className={BTN_GHOST}>
-                      <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
-                      +43 670 189 52 56
-                    </a>
-                  </div>
+                      {/* CTA: Anfrage per E-Mail, Telefon als Zweitweg */}
+                      <div
+                        id="hero-cta"
+                        className={`mt-8 flex flex-col items-stretch gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:items-center ${RISE}`}
+                        style={rise(320)}
+                      >
+                        <a href={MAIL_HREF} className={BTN_GOLD}>
+                          <Mail size={17} strokeWidth={2.25} aria-hidden={true} />
+                          <span data-edit-id="mm-hero-cta">Hausbesuch anfragen</span>
+                        </a>
+                        <a href={TEL_HREF} className={BTN_GHOST}>
+                          <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
+                          +43 670 189 52 56
+                        </a>
+                      </div>
+                    </>
+                  )}
 
                   {/* Google-Bewertungen */}
                   <a
@@ -565,14 +624,29 @@ export default async function MobileMassageWien() {
                       </li>
                   </ul>
                   <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
-                    <a href={TEL_HREF} className={BTN_GOLD}>
-                      <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
-                      Anrufen
-                    </a>
-                    <a href={MAIL_HREF} className={BTN_GHOST}>
-                      <Mail size={16} strokeWidth={2.25} aria-hidden={true} />
-                      Per E-Mail anfragen
-                    </a>
+                    {MOBILE_PAUSED ? (
+                      <>
+                        <a href={PRAXIS_BOOKING_HREF} className={BTN_GOLD}>
+                          <CalendarDays size={16} strokeWidth={2.25} aria-hidden={true} />
+                          <span data-edit-id="mm-vip-paused-cta-praxis">Termin in der Praxis buchen</span>
+                        </a>
+                        <a href={TEL_HREF} className={BTN_GHOST}>
+                          <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
+                          +43 670 189 52 56
+                        </a>
+                      </>
+                    ) : (
+                      <>
+                        <a href={TEL_HREF} className={BTN_GOLD}>
+                          <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
+                          Anrufen
+                        </a>
+                        <a href={MAIL_HREF} className={BTN_GHOST}>
+                          <Mail size={16} strokeWidth={2.25} aria-hidden={true} />
+                          Per E-Mail anfragen
+                        </a>
+                      </>
+                    )}
                   </div>
                 </div>
 
@@ -816,30 +890,58 @@ export default async function MobileMassageWien() {
               className="pointer-events-none absolute left-1/2 top-1/2 h-[520px] w-[820px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(closest-side,rgba(242,169,59,0.14),transparent)]"
             />
             <div className={`${CONTAINER} relative text-center`}>
-              <Hairline className="mx-auto" />
-              <h2
-                className={`${DISPLAY} mx-auto mt-8 max-w-3xl text-balance text-[clamp(2.1rem,4.2vw,3.4rem)] leading-[1.06] ${T_PRIMARY}`}
-              >
-                Entspannung kommt zu Ihnen
-              </h2>
-              <p
-                className={`mx-auto mt-6 max-w-lg text-[17px] leading-[1.65] ${T_BODY}`}
-              >
-                Nennen Sie mir Adresse und Wunschzeit – den Rest übernehme ich. Schreiben Sie mir oder rufen Sie an.
-              </p>
-              <p data-edit-id="mm-final-price-line" className="mt-7 text-balance text-sm font-semibold tracking-[0.06em] text-[#f2a93b]">
-                ab 120 € · 60 oder 90 Minuten · Anfahrt innerhalb Wiens inklusive
-              </p>
-              <div className="mx-auto mt-9 flex max-w-md flex-col items-stretch justify-center gap-3 sm:max-w-none sm:flex-row sm:items-center">
-                <a href={MAIL_HREF} className={BTN_GOLD}>
-                  <Mail size={17} strokeWidth={2.25} aria-hidden={true} />
-                  <span data-edit-id="mm-final-cta">Hausbesuch anfragen</span>
-                </a>
-                <a href={TEL_HREF} className={BTN_GHOST}>
-                  <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
-                  +43 670 189 52 56
-                </a>
-              </div>
+              {MOBILE_PAUSED ? (
+                <>
+                  <Hairline className="mx-auto" />
+                  <h2
+                    data-edit-id="mm-final-paused-heading"
+                    className={`${DISPLAY} mx-auto mt-8 max-w-3xl text-balance text-[clamp(2.1rem,4.2vw,3.4rem)] leading-[1.06] ${T_PRIMARY}`}
+                  >
+                    Bis dahin gerne in der Praxis
+                  </h2>
+                  <p
+                    data-edit-id="mm-final-paused-text"
+                    className={`mx-auto mt-6 max-w-lg text-[17px] leading-[1.65] ${T_BODY}`}
+                  >{"Hausbesuche sind derzeit pausiert. In meiner Praxis in Wien bin ich weiterhin gerne für Sie da – buchen Sie online oder rufen Sie mich an."}</p>
+                  <div className="mx-auto mt-9 flex max-w-md flex-col items-stretch justify-center gap-3 sm:max-w-none sm:flex-row sm:items-center">
+                    <a href={PRAXIS_BOOKING_HREF} className={BTN_GOLD}>
+                      <CalendarDays size={17} strokeWidth={2.25} aria-hidden={true} />
+                      <span data-edit-id="mm-final-paused-cta-praxis">Termin in der Praxis buchen</span>
+                    </a>
+                    <a href={TEL_HREF} className={BTN_GHOST}>
+                      <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
+                      +43 670 189 52 56
+                    </a>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <Hairline className="mx-auto" />
+                  <h2
+                    className={`${DISPLAY} mx-auto mt-8 max-w-3xl text-balance text-[clamp(2.1rem,4.2vw,3.4rem)] leading-[1.06] ${T_PRIMARY}`}
+                  >
+                    Entspannung kommt zu Ihnen
+                  </h2>
+                  <p
+                    className={`mx-auto mt-6 max-w-lg text-[17px] leading-[1.65] ${T_BODY}`}
+                  >
+                    Nennen Sie mir Adresse und Wunschzeit – den Rest übernehme ich. Schreiben Sie mir oder rufen Sie an.
+                  </p>
+                  <p data-edit-id="mm-final-price-line" className="mt-7 text-balance text-sm font-semibold tracking-[0.06em] text-[#f2a93b]">
+                    ab 120 € · 60 oder 90 Minuten · Anfahrt innerhalb Wiens inklusive
+                  </p>
+                  <div className="mx-auto mt-9 flex max-w-md flex-col items-stretch justify-center gap-3 sm:max-w-none sm:flex-row sm:items-center">
+                    <a href={MAIL_HREF} className={BTN_GOLD}>
+                      <Mail size={17} strokeWidth={2.25} aria-hidden={true} />
+                      <span data-edit-id="mm-final-cta">Hausbesuch anfragen</span>
+                    </a>
+                    <a href={TEL_HREF} className={BTN_GHOST}>
+                      <Phone size={16} strokeWidth={2.25} aria-hidden={true} />
+                      +43 670 189 52 56
+                    </a>
+                  </div>
+                </>
+              )}
               <p className={`mt-7 text-[15px] ${T_MUTED}`}>praxis@heilmasseur-domenic.at</p>
             </div>
           </section>

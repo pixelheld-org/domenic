@@ -8,6 +8,12 @@ const isProductionDeploy = process.env.VERCEL_ENV === "production";
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
+  // Nur lokal: Dev-Server vom Handy im WLAN testen, z. B.
+  // ALLOWED_DEV_ORIGINS=10.0.0.12 npm run dev. Ohne Variable keine Wirkung,
+  // in Production ohnehin nicht relevant.
+  allowedDevOrigins: process.env.ALLOWED_DEV_ORIGINS?.split(",")
+    .map((origin) => origin.trim())
+    .filter(Boolean),
   logging: {
     browserToTerminal: true,
   },
