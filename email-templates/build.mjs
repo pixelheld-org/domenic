@@ -41,10 +41,11 @@ const P = (t, extra = "") => `<p style="margin:0 0 20px;${extra}">${t}</p>`;
 const layoutA = s => doc(s.subject, "#ffffff", `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#ffffff"><tr><td align="center">
 <table role="presentation" width="560" cellpadding="0" cellspacing="0" style="width:100%;max-width:560px;font-family:${F};color:${K.ink};">
 <tr><td class="px" style="padding:40px 32px 28px;"><a href="${SITE}"><img src="${img("logo.png")}" width="49" height="32" alt="Domenic Hacker" style="display:block;border:0;"></a></td></tr>
-<tr><td class="px" style="padding:0 32px;font-size:17px;line-height:28px;">${P("Liebe Kundin, lieber Kunde,")}${s.letter.slice(0, 2).map(t => P(t)).join("")}</td></tr>
+<tr><td class="px" style="padding:0 32px;font-size:17px;line-height:28px;">${P(s.greeting ?? "Liebe Kundin, lieber Kunde,")}${s.letter.slice(0, 2).map(t => P(t)).join("")}</td></tr>
 <tr><td class="px" style="padding:8px 32px 28px;"><img src="${img(PHOTO[s.photo][0])}" width="496" alt="${PHOTO[s.photo][1]}" style="display:block;width:100%;height:auto;border-radius:14px;border:0;"></td></tr>
 <tr><td class="px" style="padding:0 32px 8px;font-size:17px;line-height:28px;">${s.letter.slice(2).map(t => P(t)).join("")}</td></tr>
 <tr><td class="px" style="padding:0 32px 36px;">${button(s.cta)}</td></tr>
+${s.outro ? `<tr><td class="px" style="padding:0 32px 12px;font-size:17px;line-height:28px;">${s.outro.map(t => P(t)).join("")}</td></tr>` : ""}
 <tr><td class="px" style="padding:0 32px 32px;">${signature(s.closing)}</td></tr>
 ${s.ps ? `<tr><td class="px" style="padding:0 32px 40px;font-size:15px;line-height:24px;color:${K.muted};"><strong style="color:${K.ink};">P.S.</strong> ${s.ps}</td></tr>` : ""}
 <tr><td class="px" style="padding:24px 32px 40px;border-top:1px solid ${K.line};font-size:12px;line-height:19px;color:#6b6b6b;">${legal("#6b6b6b")}</td></tr>
@@ -130,12 +131,19 @@ export const SEASONS = [
    letter:["fehlt Ihnen noch ein Weihnachtsgeschenk? Dann habe ich einen Vorschlag, der keinen Platz unter dem Christbaum braucht.","Eine Stunde Heilmassage. Für jemanden, der das ganze Jahr für andere da war, oder für Sie selbst.","Den Gutschein kaufen Sie online, er kommt sofort als PDF per E-Mail. Wählen Sie einen freien Betrag oder eine Block-Karte, drei Jahre gültig und einlösbar für jede Behandlung."],
    closing:"Frohe Weihnachten und bis bald in der Praxis", ps:"Auch am 24. Dezember noch möglich: Der Gutschein ist in zwei Minuten gekauft und liegt sofort in Ihrem Postfach.",
    giftHeadline:"Zu Weihnachten:<br>eine Stunde nur für sich.", giftLead:"Der Massage-Gutschein ist in zwei Minuten gekauft und liegt sofort als PDF in Ihrem Postfach." },
+  // Info-Mail statt Werbung: nur Layout A. Datum vor dem Versand prüfen.
+ { key:"winterpause", label:"Winterpause (Dez.)", layouts:["a"], cta:BOOK, photo:"liege",
+   subject:"Neue Termine im Jänner & herzliche Weihnachtsgrüße", preheader:"Nach der Winterpause bin ich ab 7. Jänner wieder für Sie da. Die Termine sind schon buchbar.",
+   greeting:"Liebe Kundinnen und Kunden,",
+   letter:["zum Jahresausklang möchte ich mich herzlich für Ihr Vertrauen in meine Arbeit und die vielen schönen Begegnungen in meiner Praxis bedanken.","Nach einer kurzen Winterpause bin ich ab dem <strong>7. Jänner 2027</strong> wieder für Sie da.","Die neuen Behandlungstermine sind bereits freigeschaltet und können ab sofort bequem über meine Website gebucht werden."],
+   outro:["Ich wünsche Ihnen und Ihren Liebsten eine wunderschöne, besinnliche Weihnachtszeit, erholsame Feiertage und einen gesunden Start ins neue Jahr.","Ich freue mich auf ein Wiedersehen!"],
+   closing:"Alles Liebe", ps:null },
 ];
 
 const manifest = [];
 for (const s of SEASONS) {
   for (const [L, fn, title] of [["a", layoutA, "Brief"], ["b", layoutB, "Website"], ["c", layoutC, "Gutschein"]]) {
-    if (L === "c") continue; // Layout C vorerst nicht verwendet (Entscheidung 16.12.2026)
+    if (!(s.layouts ?? ["a", "b"]).includes(L)) continue; // Layout C vorerst nicht verwendet (Entscheidung 16.12.2026)
     const alias = `saison-${s.key}-${L}`;
     writeFileSync(`${OUT}/${alias}.html`, fn(s));
     manifest.push({ alias, name: `Saison · ${s.label} · ${L.toUpperCase()} ${title}`, subject: s.subject });
