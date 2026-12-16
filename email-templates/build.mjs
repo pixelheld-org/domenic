@@ -21,7 +21,6 @@ const PHOTO = {
   liege: ["praxis-liege.jpg", "Behandlungsraum mit Massageliege in der Feldgasse"],
   raum: ["praxis-raum.jpg", "Heller Behandlungsraum der Praxis in der Josefstadt"],
   sport: ["sportmassage.jpg", "Domenic Hacker bei einer Sportmassage im Wettkampf"],
-  weihnachtsgruss: ["weihnachtsgruss.jpg", "Weihnachtskarte „Frohe Weihnachten“ von Heilmasseur Domenic Hacker zwischen Tannenzweigen"],
   weihnachtsgutschein: ["weihnachtsgutschein.jpg", "Weihnachtsgutschein „Zeit für sich“ von Heilmasseur Domenic Hacker zwischen Tannenzweigen"],
 };
 
@@ -43,7 +42,7 @@ const layoutA = s => doc(s.subject, "#ffffff", `<table role="presentation" width
 <table role="presentation" width="560" cellpadding="0" cellspacing="0" style="width:100%;max-width:560px;font-family:${F};color:${K.ink};">
 <tr><td class="px" style="padding:40px 32px 28px;"><a href="${SITE}"><img src="${img("logo.png")}" width="49" height="32" alt="Domenic Hacker" style="display:block;border:0;"></a></td></tr>
 <tr><td class="px" style="padding:0 32px;font-size:17px;line-height:28px;">${P(s.greeting ?? "Liebe Kundin, lieber Kunde,")}${s.letter.slice(0, 2).map(t => P(t)).join("")}</td></tr>
-<tr><td class="px" style="padding:8px 32px 28px;"><img src="${img(PHOTO[s.photo][0])}" width="496" alt="${PHOTO[s.photo][1]}" style="display:block;width:100%;height:auto;border-radius:14px;border:0;"></td></tr>
+${s.photo ? `<tr><td class="px" style="padding:8px 32px 28px;"><img src="${img(PHOTO[s.photo][0])}" width="496" alt="${PHOTO[s.photo][1]}" style="display:block;width:100%;height:auto;border-radius:14px;border:0;"></td></tr>` : ""}
 <tr><td class="px" style="padding:0 32px 8px;font-size:17px;line-height:28px;">${s.letter.slice(2).map(t => P(t)).join("")}</td></tr>
 <tr><td class="px" style="padding:0 32px 36px;">${button(s.cta)}</td></tr>
 ${s.outro ? `<tr><td class="px" style="padding:0 32px 12px;font-size:17px;line-height:28px;">${s.outro.map(t => P(t)).join("")}</td></tr>` : ""}
@@ -133,7 +132,7 @@ export const SEASONS = [
    closing:"Frohe Weihnachten und bis bald in der Praxis", ps:"Auch am 24. Dezember noch möglich: Der Gutschein ist in zwei Minuten gekauft und liegt sofort in Ihrem Postfach.",
    giftHeadline:"Zu Weihnachten:<br>eine Stunde nur für sich.", giftLead:"Der Massage-Gutschein ist in zwei Minuten gekauft und liegt sofort als PDF in Ihrem Postfach." },
   // Info-Mail statt Werbung: nur Layout A. Datum vor dem Versand prüfen.
- { key:"winterpause", label:"Winterpause (Dez.)", layouts:["a"], cta:BOOK, photo:"weihnachtsgruss",
+ { key:"winterpause", label:"Winterpause (Dez.)", layouts:["a"], cta:BOOK, photo:null,
    subject:"Neue Termine im Jänner & herzliche Weihnachtsgrüße", preheader:"Nach der Winterpause bin ich ab 7. Jänner wieder für Sie da. Die Termine sind schon buchbar.",
    greeting:"Liebe Kundinnen und Kunden,",
    letter:["zum Jahresausklang möchte ich mich herzlich für Ihr Vertrauen in meine Arbeit und die vielen schönen Begegnungen in meiner Praxis bedanken.","Nach einer kurzen Winterpause bin ich ab dem <strong>7. Jänner 2027</strong> wieder für Sie da.","Die neuen Behandlungstermine sind bereits freigeschaltet und können ab sofort bequem über meine Website gebucht werden."],
