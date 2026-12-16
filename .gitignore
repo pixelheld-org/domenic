@@ -42,3 +42,4 @@ next-env.d.ts
 
 # offers / private docs
 Angebot_*.pdf
+email-templates/dist/

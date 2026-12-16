@@ -1,0 +1,1 @@
+Porträt-Zuschnitt (Quelle domenic-portrait.webp): ffmpeg crop=1250:1250:0:230, scale=192:192 — von Josef am 16.12.2026 gewählt
