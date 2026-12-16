@@ -38,7 +38,7 @@ export function KrankenkassenTabelle() {
                   <p data-edit-id="preise-kassen-ogk-full" className="text-xs text-[#666]">Österreichische Gesundheitskasse</p>
                 </td>
                 <td className="px-4 sm:px-6 py-4 text-sm text-[#333] align-top">
-                  <span data-edit-id="preise-kassen-ogk-amount">ca. €10,60 (20 Min Heilmassage) bis ca. €16,90 (45 Min Lymphdrainage)</span>
+                  <span data-edit-id="preise-kassen-ogk-amount">ab ca. €10,60 (20 Min Heilmassage)</span>
                   <p data-edit-id="preise-kassen-ogk-cond-mobile" className="sm:hidden mt-1 text-xs text-[#555]">Ärztliche Verordnung nötig. Bis 30.06.2027 keine chefärztliche Bewilligung erforderlich.</p>
                 </td>
                 <td className="hidden sm:table-cell px-4 sm:px-6 py-4 text-sm text-[#555] align-top">
@@ -51,7 +51,7 @@ export function KrankenkassenTabelle() {
                   <p data-edit-id="preise-kassen-bvaeb-full" className="text-xs text-[#666]">Versicherungsanstalt öffentlich Bediensteter</p>
                 </td>
                 <td className="px-4 sm:px-6 py-4 text-sm text-[#333] align-top">
-                  <span data-edit-id="preise-kassen-bvaeb-amount">ca. €11,20 (20 Min Heilmassage) bis ca. €17,70 (45 Min Lymphdrainage)</span>
+                  <span data-edit-id="preise-kassen-bvaeb-amount">ab ca. €11,20 (20 Min Heilmassage)</span>
                   <p data-edit-id="preise-kassen-bvaeb-cond-mobile" className="sm:hidden mt-1 text-xs text-[#555]">Ärztliche Verordnung + chefärztliche Bewilligung vor Therapiebeginn.</p>
                 </td>
                 <td className="hidden sm:table-cell px-4 sm:px-6 py-4 text-sm text-[#555] align-top">
@@ -64,7 +64,7 @@ export function KrankenkassenTabelle() {
                   <p data-edit-id="preise-kassen-svs-full" className="text-xs text-[#666]">Sozialversicherung der Selbständigen</p>
                 </td>
                 <td className="px-4 sm:px-6 py-4 text-sm text-[#333] align-top">
-                  <span data-edit-id="preise-kassen-svs-amount">ca. €5,66 (15–20 Min Heilmassage) bis ca. €21,22 (60 Min Lymphdrainage)</span>
+                  <span data-edit-id="preise-kassen-svs-amount">ab ca. €5,66 (15–20 Min Heilmassage)</span>
                   <p data-edit-id="preise-kassen-svs-cond-mobile" className="sm:hidden mt-1 text-xs text-[#555]">Ärztliche Verordnung + chefärztliche Bewilligung. SVS-Gesundheitshunderter zusätzlich möglich.</p>
                 </td>
                 <td className="hidden sm:table-cell px-4 sm:px-6 py-4 text-sm text-[#555] align-top">
