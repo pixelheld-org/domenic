@@ -142,7 +142,7 @@ export default function Visitenkarte10() {
             }}
           >
             Heilmassage · Klassische Massage<br />
-            Lymphdrainage · Sportmassage
+            Sportmassage
           </p>
         </div>
 

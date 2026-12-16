@@ -13,7 +13,7 @@ import { Footer } from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Heilmasseur Domenic Hacker | Heilmassage Wien 1080",
   description:
-    "Diplomierter Heilmasseur in Wien 1080 (Josefstadt). Heilmassage, Lymphdrainage & Klassische Massage – gezielt, wirksam und individuell. Jetzt Termin buchen.",
+    "Diplomierter Heilmasseur in Wien 1080 (Josefstadt). Heilmassage, Sportmassage & Klassische Massage – gezielt, wirksam und individuell. Jetzt Termin buchen.",
   alternates: {
     canonical: "https://heilmasseur-domenic.at",
   },

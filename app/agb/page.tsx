@@ -102,7 +102,6 @@ export default function Agb() {
             <ul className="list-disc pl-6 mt-2">
               <li data-edit-id="agb-2-li1">Heilmassage</li>
               <li data-edit-id="agb-2-li2">Sportmassage</li>
-              <li data-edit-id="agb-2-li3">Manuelle Lymphdrainage</li>
               <li data-edit-id="agb-2-li4">Klassische Massage</li>
             </ul>
             <p data-edit-id="agb-2-p2" className="mt-3">
@@ -238,7 +237,7 @@ export default function Agb() {
               8. Haftung und Hinweis zur Heilmassage
             </h2>
             <p data-edit-id="agb-8-p1">
-              Heilmassage, Sportmassage, Lymphdrainage und klassische Massage
+              Heilmassage, Sportmassage und klassische Massage
               ersetzen keine ärztliche Diagnose, Behandlung oder Therapie. Es
               werden keine Heilversprechen abgegeben. Bei Beschwerden mit
               medizinischem Klärungsbedarf ist eine Ärztin oder ein Arzt

@@ -17,7 +17,7 @@ export const settingsSchema = defineType({
       type: "text",
       rows: 2,
       initialValue:
-        "Diplomierter Heilmasseur in Wien 1080 (Josefstadt). Heilmassage, Lymphdrainage & Klassische Massage. Termine online buchen.",
+        "Diplomierter Heilmasseur in Wien 1080 (Josefstadt). Heilmassage, Sportmassage & Klassische Massage. Termine online buchen.",
     }),
     defineField({
       name: "heroHeadline",

@@ -254,7 +254,7 @@ export function VoucherPDF({ voucher }: { voucher: VoucherPDFData }) {
             </View>
             <View>
               <Text style={s.treatments}>
-                {"Heilmassage · Klassische Massage\nLymphdrainage · Sportmassage"}
+                {"Heilmassage · Klassische Massage\nSportmassage"}
               </Text>
               <Text style={s.masseurName}>Domenic Hacker · Dipl. Heilmasseur</Text>
             </View>

@@ -185,7 +185,7 @@ export default function Gutschein3() {
           </h2>
           <p style={{ margin: "0 0 2.5mm", color: "#555" }}>
             Termin vorab vereinbaren und Gutschein zur Behandlung mitbringen. Einlösbar
-            für alle Behandlungen — Heilmassage, Klassische Massage, Lymphdrainage,
+            für alle Behandlungen — Heilmassage, Klassische Massage,
             Sportmassage.
           </p>
 

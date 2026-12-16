@@ -1,6 +1,6 @@
 "use client";
 
-import { Heart, Droplets, Hand } from "lucide-react";
+import { Heart, BicepsFlexed, Hand } from "lucide-react";
 
 export function Services() {
   return (
@@ -75,24 +75,24 @@ export function Services() {
                 02
               </span>
               <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:scale-110" style={{ backgroundColor: "#0d4f4f12" }}>
-                <Droplets size={26} style={{ color: "#0d4f4f" }} strokeWidth={2.5} />
+                <BicepsFlexed size={26} style={{ color: "#0d4f4f" }} strokeWidth={2.5} />
               </div>
-              <h3 data-edit-id="service-lymphdrainage-title" className="mt-6 text-xl font-extrabold text-[#111]">
-                Lymphdrainage
+              <h3 data-edit-id="service-sportmassage-title" className="mt-6 text-xl font-extrabold text-[#111]">
+                Sportmassage & Tiefengewebsmassage
               </h3>
-              <p data-edit-id="service-lymphdrainage-desc" className="mt-3 text-[#555] leading-relaxed text-sm">
-                Manuelle Lymphdrainage zur Entstauung bei Schwellungen und Lymphödemen. Unterstützt den Abtransport von Flüssigkeit und fördert die Regeneration.
+              <p data-edit-id="service-sportmassage-desc" className="mt-3 text-[#555] leading-relaxed text-sm">
+                Tiefe, kontrollierte Massage für aktive Menschen. Löst Triggerpunkte und Verspannungen nach dem Training, verbessert die Beweglichkeit und unterstützt die Regeneration.
               </p>
               <div className="mt-6 flex items-center justify-between">
                 <span
-                  data-edit-id="service-lymphdrainage-price"
+                  data-edit-id="service-sportmassage-price"
                   className="inline-flex rounded-full px-4 py-1.5 text-sm font-bold text-white"
                   style={{ background: "linear-gradient(135deg, #0d4f4f, #0d4f4fcc)" }}
                 >
                   Ab €55
                 </span>
-                <a href="/buchen" className="text-sm font-bold transition-colors hover:underline text-[#0d4f4f]">
-                  <span data-edit-id="service-lymphdrainage-cta">Termin buchen →</span>
+                <a href="/sportmassage-wien" className="text-sm font-bold transition-colors hover:underline text-[#0d4f4f]">
+                  <span data-edit-id="service-sportmassage-cta">Mehr erfahren →</span>
                 </a>
               </div>
             </div>

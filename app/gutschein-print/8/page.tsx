@@ -73,7 +73,7 @@ export default function Gutschein8() {
               maxWidth: "115mm",
             }}
           >
-            Einlösbar für Heilmassage, Klassische Massage, Lymphdrainage und Sportmassage.
+            Einlösbar für Heilmassage, Klassische Massage und Sportmassage.
             Drei Jahre gültig.
           </p>
         </div>

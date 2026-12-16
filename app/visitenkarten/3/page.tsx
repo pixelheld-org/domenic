@@ -155,7 +155,6 @@ export default function Visitenkarte3() {
             {[
               "Heilmassage",
               "Klassische Massage",
-              "Lymphdrainage",
               "Sportmassage",
             ].map((t) => (
               <li key={t} style={{ display: "flex", gap: "1.5mm", alignItems: "center" }}>

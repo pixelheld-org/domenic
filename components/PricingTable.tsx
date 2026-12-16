@@ -51,18 +51,21 @@ export function PricingTable() {
           </tr>
           <tr className="border-b border-gray-100 hover:bg-[#0d4f4f]/[0.02] transition-colors">
             <td className="px-4 sm:px-8 py-4 sm:py-6">
-              <span data-edit-id="pricing-row-lymph-name" className="font-bold text-sm sm:text-base text-[#111]">
-                Lymphdrainage
-              </span>
+              <Link
+                href="/sportmassage-wien"
+                className="font-bold text-sm sm:text-base text-[#111] hover:text-[#0d4f4f] hover:underline transition-colors"
+              >
+                <span data-edit-id="pricing-row-sportmassage-name">Sportmassage</span>
+              </Link>
             </td>
             <td className="px-2 sm:px-6 py-4 sm:py-6 text-center whitespace-nowrap">
-              <span data-edit-id="pricing-row-lymph-30" className="text-base sm:text-xl font-extrabold text-[#333]">€55</span>
+              <span data-edit-id="pricing-row-sportmassage-30" className="text-base sm:text-xl font-extrabold text-[#333]">€55</span>
             </td>
             <td className="px-2 sm:px-6 py-4 sm:py-6 text-center whitespace-nowrap">
-              <span data-edit-id="pricing-row-lymph-45" className="text-base sm:text-xl font-extrabold text-[#333]">€70</span>
+              <span data-edit-id="pricing-row-sportmassage-45" className="text-base sm:text-xl font-extrabold text-[#333]">€70</span>
             </td>
             <td className="px-2 sm:px-6 py-4 sm:py-6 text-center whitespace-nowrap">
-              <span data-edit-id="pricing-row-lymph-60" className="text-base sm:text-xl font-extrabold text-[#e8654a]">€85</span>
+              <span data-edit-id="pricing-row-sportmassage-60" className="text-base sm:text-xl font-extrabold text-[#e8654a]">€85</span>
             </td>
           </tr>
           <tr className="hover:bg-[#0d4f4f]/[0.02] transition-colors">
