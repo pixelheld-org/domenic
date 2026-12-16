@@ -21,6 +21,7 @@ const PHOTO = {
   liege: ["praxis-liege.jpg", "Behandlungsraum mit Massageliege in der Feldgasse"],
   raum: ["praxis-raum.jpg", "Heller Behandlungsraum der Praxis in der Josefstadt"],
   sport: ["sportmassage.jpg", "Domenic Hacker bei einer Sportmassage im Wettkampf"],
+  weihnachtsgruss: ["weihnachtsgruss.jpg", "Weihnachtskarte „Frohe Weihnachten“ von Heilmasseur Domenic Hacker zwischen Tannenzweigen"],
   weihnachtsgutschein: ["weihnachtsgutschein.jpg", "Weihnachtsgutschein „Zeit für sich“ von Heilmasseur Domenic Hacker zwischen Tannenzweigen"],
 };
 
@@ -132,7 +133,7 @@ export const SEASONS = [
    closing:"Frohe Weihnachten und bis bald in der Praxis", ps:"Auch am 24. Dezember noch möglich: Der Gutschein ist in zwei Minuten gekauft und liegt sofort in Ihrem Postfach.",
    giftHeadline:"Zu Weihnachten:<br>eine Stunde nur für sich.", giftLead:"Der Massage-Gutschein ist in zwei Minuten gekauft und liegt sofort als PDF in Ihrem Postfach." },
   // Info-Mail statt Werbung: nur Layout A. Datum vor dem Versand prüfen.
- { key:"winterpause", label:"Winterpause (Dez.)", layouts:["a"], cta:BOOK, photo:"liege",
+ { key:"winterpause", label:"Winterpause (Dez.)", layouts:["a"], cta:BOOK, photo:"weihnachtsgruss",
    subject:"Neue Termine im Jänner & herzliche Weihnachtsgrüße", preheader:"Nach der Winterpause bin ich ab 7. Jänner wieder für Sie da. Die Termine sind schon buchbar.",
    greeting:"Liebe Kundinnen und Kunden,",
    letter:["zum Jahresausklang möchte ich mich herzlich für Ihr Vertrauen in meine Arbeit und die vielen schönen Begegnungen in meiner Praxis bedanken.","Nach einer kurzen Winterpause bin ich ab dem <strong>7. Jänner 2027</strong> wieder für Sie da.","Die neuen Behandlungstermine sind bereits freigeschaltet und können ab sofort bequem über meine Website gebucht werden."],
