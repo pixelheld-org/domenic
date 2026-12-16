@@ -17,11 +17,11 @@ const geistSans = Geist({
 export const metadata: Metadata = {
   title: "Heilmasseur Domenic Hacker | Heilmassage Wien 1080",
   description:
-    "Diplomierter Heilmasseur in Wien 1080 (Josefstadt). Heilmassage, Lymphdrainage & Klassische Massage. Termine online buchen. Krankenkasse erstattet.",
+    "Diplomierter Heilmasseur in Wien 1080 (Josefstadt). Heilmassage, Sportmassage & Klassische Massage. Termine online buchen. Krankenkasse erstattet.",
   openGraph: {
     title: "Heilmasseur Domenic Hacker | Heilmassage Wien 1080",
     description:
-      "Diplomierter Heilmasseur in Wien 1080. Heilmassage, Lymphdrainage & Klassische Massage. Jetzt Termin buchen.",
+      "Diplomierter Heilmasseur in Wien 1080. Heilmassage, Sportmassage & Klassische Massage. Jetzt Termin buchen.",
     url: "https://heilmasseur-domenic.at",
     siteName: "Heilmasseur Domenic Hacker",
     locale: "de_AT",

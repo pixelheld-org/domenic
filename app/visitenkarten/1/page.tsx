@@ -106,7 +106,7 @@ export default function Visitenkarte1() {
             position: "relative",
           }}
         >
-          Heilmassage · Lymphdrainage · Sport- &amp; Klassische Massage
+          Heilmassage · Sport- &amp; Klassische Massage
         </p>
       </div>
 

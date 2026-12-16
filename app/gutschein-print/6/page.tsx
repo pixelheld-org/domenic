@@ -117,7 +117,7 @@ export default function Gutschein6() {
               <span style={{ color: "#0d4f4f" }}>Erholung</span>.
             </h1>
             <p style={{ fontSize: "7pt", color: "#555", margin: "2mm 0 0", lineHeight: 1.4 }}>
-              Einlösbar für Heilmassage, Klassische Massage, Lymphdrainage und Sportmassage.
+              Einlösbar für Heilmassage, Klassische Massage und Sportmassage.
             </p>
           </div>
 

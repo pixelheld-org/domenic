@@ -108,7 +108,7 @@ export default function Gutschein1() {
               fontStyle: "italic",
             }}
           >
-            Heilmassage · Klassische Massage · Lymphdrainage · Sportmassage
+            Heilmassage · Klassische Massage · Sportmassage
           </p>
         </div>
 
@@ -235,7 +235,6 @@ export default function Gutschein1() {
             {[
               "Heilmassage",
               "Klassische Massage",
-              "Lymphdrainage",
               "Sportmassage",
             ].map((t) => (
               <li

@@ -157,7 +157,7 @@ export default function Gutschein9() {
             — Behandlungen
           </p>
           <p style={{ margin: "1.5mm 0 0", color: "#555", maxWidth: "120mm" }}>
-            Heilmassage · Klassische Massage · Lymphdrainage · Sportmassage.
+            Heilmassage · Klassische Massage · Sportmassage.
             Termin vorab vereinbaren und Gutschein zur Behandlung mitbringen.
           </p>
         </div>

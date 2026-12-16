@@ -82,7 +82,7 @@ export default function Gutschein4() {
             }}
           >
             Eine Behandlung als Geschenk — einlösbar für Heilmassage,
-            Klassische Massage, Lymphdrainage oder Sportmassage.
+            Klassische Massage oder Sportmassage.
           </p>
         </div>
 

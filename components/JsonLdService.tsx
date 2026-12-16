@@ -22,7 +22,7 @@ const VARIANT_DATA = {
   overview: {
     name: "Heilmassage & Sportmassage Wien 1080",
     description:
-      "Diplomierte Heilmassage und Sportmassage in Wien 1080 (Josefstadt). Heilmassage, Lymphdrainage, Klassische Massage, Sportmassage — individuell auf den Bedarf abgestimmt.",
+      "Diplomierte Heilmassage und Sportmassage in Wien 1080 (Josefstadt). Heilmassage, Klassische Massage, Sportmassage — individuell auf den Bedarf abgestimmt.",
     serviceType: "Massage",
     priceRange: "€55–€85",
   },

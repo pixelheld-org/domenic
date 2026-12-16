@@ -153,7 +153,7 @@ export default function Visitenkarte6() {
           </span>
           <p style={{ margin: "1.5mm 0 0", color: "#555", fontSize: "6.5pt" }}>
             Heilmassage · Klassische Massage<br />
-            Lymphdrainage · Sportmassage
+            Sportmassage
           </p>
         </div>
 

@@ -26,7 +26,7 @@ export function Footer() {
               </span>
             </div>
             <p data-edit-id="footer-brand-blurb" className="mt-3 text-sm text-white/60 leading-relaxed">
-              Diplomierter Heilmasseur in Wien 1080. Heilmassage, Lymphdrainage & Klassische Massage. Feldgasse 3/20, 1080 Wien.
+              Diplomierter Heilmasseur in Wien 1080. Heilmassage, Sportmassage & Klassische Massage. Feldgasse 3/20, 1080 Wien.
             </p>
             <a
               href="https://www.instagram.com/heilmasseurdomenic"

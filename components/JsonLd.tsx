@@ -3,7 +3,7 @@ const schemaData = {
   "@type": "HealthAndBeautyBusiness",
   name: "Heilmasseur Domenic Hacker",
   description:
-    "Diplomierter Heilmasseur in Wien 1080. Heilmassage, Lymphdrainage & Klassische Massage.",
+    "Diplomierter Heilmasseur in Wien 1080. Heilmassage, Sportmassage & Klassische Massage.",
   url: "https://heilmasseur-domenic.at",
   telephone: "+4367018952556",
   email: "praxis@heilmasseur-domenic.at",
@@ -32,16 +32,6 @@ const schemaData = {
       {
         "@type": "Offer",
         itemOffered: { "@type": "Service", name: "Heilmassage" },
-        priceSpecification: {
-          "@type": "PriceSpecification",
-          price: "55",
-          priceCurrency: "EUR",
-          description: "Ab 30 Minuten",
-        },
-      },
-      {
-        "@type": "Offer",
-        itemOffered: { "@type": "Service", name: "Lymphdrainage" },
         priceSpecification: {
           "@type": "PriceSpecification",
           price: "55",

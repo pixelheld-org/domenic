@@ -1,6 +1,6 @@
 "use client";
 
-import { Heart, Droplets, Hand } from "lucide-react";
+import { Heart, Hand } from "lucide-react";
 
 export function Services() {
   return (
@@ -33,7 +33,7 @@ export function Services() {
           </p>
         </div>
 
-        <div className="mt-14 sm:mt-20 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+        <div className="mt-14 sm:mt-20 grid sm:grid-cols-2 gap-6 sm:gap-8">
           <div
             className="group relative rounded-3xl bg-white border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-2"
             style={{ boxShadow: "0 4px 30px #e8654a10" }}
@@ -68,43 +68,11 @@ export function Services() {
 
           <div
             className="group relative rounded-3xl bg-white border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-2"
-            style={{ boxShadow: "0 4px 30px #0d4f4f10" }}
-          >
-            <div className="p-8 sm:p-10">
-              <span aria-hidden="true" className="absolute top-6 right-8 text-[5rem] font-extrabold leading-none opacity-[0.04] select-none">
-                02
-              </span>
-              <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:scale-110" style={{ backgroundColor: "#0d4f4f12" }}>
-                <Droplets size={26} style={{ color: "#0d4f4f" }} strokeWidth={2.5} />
-              </div>
-              <h3 data-edit-id="service-lymphdrainage-title" className="mt-6 text-xl font-extrabold text-[#111]">
-                Lymphdrainage
-              </h3>
-              <p data-edit-id="service-lymphdrainage-desc" className="mt-3 text-[#555] leading-relaxed text-sm">
-                Manuelle Lymphdrainage zur Entstauung bei Schwellungen und Lymphödemen. Unterstützt den Abtransport von Flüssigkeit und fördert die Regeneration.
-              </p>
-              <div className="mt-6 flex items-center justify-between">
-                <span
-                  data-edit-id="service-lymphdrainage-price"
-                  className="inline-flex rounded-full px-4 py-1.5 text-sm font-bold text-white"
-                  style={{ background: "linear-gradient(135deg, #0d4f4f, #0d4f4fcc)" }}
-                >
-                  Ab €55
-                </span>
-                <a href="/buchen" className="text-sm font-bold transition-colors hover:underline text-[#0d4f4f]">
-                  <span data-edit-id="service-lymphdrainage-cta">Termin buchen →</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div
-            className="group relative rounded-3xl bg-white border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-2"
             style={{ boxShadow: "0 4px 30px #f2a93b10" }}
           >
             <div className="p-8 sm:p-10">
               <span aria-hidden="true" className="absolute top-6 right-8 text-[5rem] font-extrabold leading-none opacity-[0.04] select-none">
-                03
+                02
               </span>
               <div className="inline-flex h-14 w-14 items-center justify-center rounded-2xl transition-transform duration-300 group-hover:scale-110" style={{ backgroundColor: "#f2a93b12" }}>
                 <Hand size={26} style={{ color: "#f2a93b" }} strokeWidth={2.5} />

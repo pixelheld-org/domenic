@@ -106,7 +106,7 @@ export default function Gutschein5() {
               Eine Behandlung<br />zum Verschenken.
             </h1>
             <p style={{ fontSize: "7pt", color: "#555", margin: "2mm 0 0", lineHeight: 1.4 }}>
-              Heilmassage · Klassische Massage · Lymphdrainage · Sportmassage
+              Heilmassage · Klassische Massage · Sportmassage
             </p>
           </div>
 

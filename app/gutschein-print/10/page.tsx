@@ -109,7 +109,7 @@ export default function Gutschein10() {
               lineHeight: 1.4,
             }}
           >
-            Einlösbar für Heilmassage, Klassische Massage, Lymphdrainage und Sportmassage.
+            Einlösbar für Heilmassage, Klassische Massage und Sportmassage.
           </p>
         </div>
 

@@ -21,22 +21,13 @@ const FALLBACK_ITEMS: SanityPricingItem[] = [
     sortOrder: 0,
   },
   {
-    _id: "fallback-lymphdrainage",
-    serviceName: "Lymphdrainage",
-    price30: 55,
-    price45: 70,
-    price60: 85,
-    popular: false,
-    sortOrder: 1,
-  },
-  {
     _id: "fallback-klassisch",
     serviceName: "Klassische Massage",
     price30: 55,
     price45: 70,
     price60: 85,
     popular: false,
-    sortOrder: 2,
+    sortOrder: 1,
   },
 ];
 

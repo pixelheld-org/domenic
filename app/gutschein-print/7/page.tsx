@@ -86,7 +86,7 @@ export default function Gutschein7() {
               }}
             >
               Einlösbar für alle Behandlungen — Heilmassage, Klassische Massage,
-              Lymphdrainage, Sportmassage.
+              Sportmassage.
             </p>
           </div>
 

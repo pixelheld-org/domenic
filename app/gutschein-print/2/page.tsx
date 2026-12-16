@@ -74,7 +74,7 @@ export default function Gutschein2() {
                 lineHeight: 1.4,
               }}
             >
-              Heilmassage · Klassische Massage<br />Lymphdrainage · Sportmassage
+              Heilmassage · Klassische Massage · Sportmassage
             </p>
             <p
               style={{
