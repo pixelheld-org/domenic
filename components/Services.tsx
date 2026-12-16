@@ -78,7 +78,7 @@ export function Services() {
                 <BicepsFlexed size={26} style={{ color: "#0d4f4f" }} strokeWidth={2.5} />
               </div>
               <h3 data-edit-id="service-sportmassage-title" className="mt-6 text-xl font-extrabold text-[#111]">
-                Sportmassage
+                Sportmassage & Tiefengewebsmassage
               </h3>
               <p data-edit-id="service-sportmassage-desc" className="mt-3 text-[#555] leading-relaxed text-sm">
                 Tiefe, kontrollierte Massage für aktive Menschen. Löst Triggerpunkte und Verspannungen nach dem Training, verbessert die Beweglichkeit und unterstützt die Regeneration.
