@@ -65,7 +65,7 @@ export function Pricing() {
             </span>
             <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#555]">
               <Check size={16} className="text-[#0d4f4f]" />
-              <span data-edit-id="home-pricing-feat-2">Keine Vertragsbindung</span>
+              <span data-edit-id="home-pricing-feat-2">{"Persönliche Betreuung"}</span>
             </span>
             <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#555]">
               <Check size={16} className="text-[#0d4f4f]" />
