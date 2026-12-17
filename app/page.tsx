@@ -51,7 +51,7 @@ export default async function Home() {
         <GoogleReviews />
         <Pricing />
 
-        <section className="pt-14 pb-20 sm:pt-16 sm:pb-24 bg-white">
+        <section className="py-20 sm:py-24 bg-white">
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="flex flex-col sm:flex-row items-center gap-10 sm:gap-14">
               <div className="relative shrink-0 w-56 h-56 sm:w-68 sm:h-68 rounded-full overflow-hidden border-4 border-[#0d4f4f]/10 shadow-xl">
