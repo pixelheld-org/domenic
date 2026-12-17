@@ -7,7 +7,7 @@ export function Pricing() {
   return (
     <section
       id="preise"
-      className="relative py-24 sm:py-32 bg-white overflow-hidden"
+      className="relative pt-24 pb-16 sm:pt-32 sm:pb-24 bg-white overflow-hidden"
     >
       <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[600px] rounded-full bg-[#0d4f4f]/[0.03] blur-3xl" />
 
