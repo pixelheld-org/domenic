@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Star } from "lucide-react";
 import { GoogleReviewsMarquee } from "./GoogleReviewsMarquee";
+import { ReviewText } from "./ReviewText";
 
 // ─── Fallback data ─────────────────────────────────────────────────────────────
 
@@ -271,9 +272,11 @@ export async function GoogleReviews() {
                 <StarRating rating={review.rating} />
               </div>
 
-              <p className="mt-4 flex-1 text-sm text-[#444] leading-relaxed">
-                {review.text}
-              </p>
+              <ReviewText
+                reviewId={review.id}
+                name={review.name}
+                text={review.text}
+              />
 
               <div className="mt-5 pt-4 border-t border-gray-100">
                 <div className="flex items-center gap-3">
